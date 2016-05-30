@@ -43,7 +43,7 @@ Amount of the result item.
 
 ### durability
 
-Data value of the result item. Default value id '0'.
+Data value of the result item. Default value is '0'.
 
 ### result-list
 
