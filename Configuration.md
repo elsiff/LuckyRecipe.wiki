@@ -43,7 +43,7 @@ Amount of the result item.
 
 ### durability
 
-Data value of the result item.
+Data value of the result item. Default value id '0'.
 
 ### result-list
 
@@ -68,26 +68,29 @@ Amount of the result item.
 
 ### durability
 
-Data value of the result item.
+Data value of the result item. Default value is '0'.
 
 ### display-name
 
-Display name of the result item.
+Display name of the result item. This value isn't always required.
 
 ### lore
 
-Lore of the result item.
+Lore of the result item. This value isn't always required.
 
 ### enchantments
 
 List of the enchantments. The format is `"enchantment_name|level"`.  
-For the ID list of enchantments, visit http://minecraft.gamepedia.com/Data_values#Enchantment_IDs
+For the ID list of enchantments, visit http://minecraft.gamepedia.com/Data_values#Enchantment_IDs  
+This value isn't always required.
 
 ### hide-flags
 
 List of the flags that hide some attributes of the item.  
-For the ID list of flags, visit https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html
+For the ID list of flags, visit https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html  
+This value isn't always required.
 
 ### color
 
-Hex code of the leather armor's color.
+Hex code of the leather armor's color.  
+This value isn't always required.
